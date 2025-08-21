@@ -1,0 +1,8 @@
+body {
+  height: 100vh;
+}
+
+.circle {
+  border: 1px solid red;
+  border-radius: 50%;
+}
